@@ -31,8 +31,9 @@ const initialTodos=[
     },
 ];
 function App() {
-      const[todos, setTodos]= useState(initialTodos)
-  return (
+
+    const[todos, setTodos]= useState(initialTodos)
+return (
     <ThemeProvider theme={theme}>
     <div className="App" style={{
         background:"#191b1f",display:"flex", alignItems:"center" , justifyContent:"center" , height:"100%", direction:"rtl"}}>
@@ -41,7 +42,7 @@ function App() {
         </TodosContext.Provider>
     </div>
     </ThemeProvider>
-  );
-}
+); 
+        }
 
 export default App;
